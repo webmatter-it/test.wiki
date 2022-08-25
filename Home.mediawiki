@@ -6,11 +6,15 @@ body {
 }
 '''
 
-''' html
+'''html
 <ul>
 <li>Apples</li>
 <li>Bananas</li>
 <li>Pears</li>
 
 </ul>
+'''
+
+'''php
+echo "This is php";
 '''
